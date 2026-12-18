@@ -10,7 +10,7 @@ An interactive kinematic simulator for linkages and mechanisms. Drag joints, pin
 
 ### 💡 Want a tool I haven't built?
 
-**[Request one here](https://github.com/blaze157/linkage-simulator/issues/new?template=tool-request.md)** — it takes a minute and I read every one.
+**[Post an idea on the tool-ideas board](https://github.com/blaze157/tool-ideas/discussions)** — describe it, and others can comment and vote on what they want built.
 
 ### ☕ Support the work
 
